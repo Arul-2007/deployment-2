@@ -23,13 +23,13 @@ function About() {
         <div className="about-card">
           <h3>What I Do</h3>
           <p>
-           I develop responsive and intuitive web applications using modern technologies. My core expertise includes frontend development with React and strong foundations in backend systems. I focus on delivering clean code, structured development practices, and performance-driven solutions that provide real value to users.
+           I develop responsive and intuitive web applications using modern technologies. My core expertise includes frontend development with React and strong foundations in backend systems.
           </p>
         </div>
         <div className="about-card">
           <h3>How I Work</h3>
           <p>
-           I believe in a collaborative and process-oriented approach. I start by understanding requirements clearly, plan with precision, and execute with attention to detail. I iterate, test, and refine every feature to ensure the final product is reliable, scalable, and aligned with user expectations. Communication, adaptability, and continuous improvement are at the core of my workflow.
+           I believe in a collaborative and process-oriented approach.I iterate, test, and refine every feature to ensure the final product is reliable, scalable, and aligned with user expectations. Communication, adaptability, and continuous improvement are at the core of my workflow.
           </p>
         </div>
       </div>
