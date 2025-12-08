@@ -1,10 +1,10 @@
 /* src/index.css */
 
 :root {
-  --bg-gradient: radial-gradient(circle at top left, #12c2e9, #e799c1b4 40%, #c3b2b2);
+  --bg-gradient: radial-gradient(circle at top left, #3c51c7, #175cd3b4 40%, #848cdc);
   --card-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
-  --accent: #ffffffa2;
-  --accent-strong: #ff7ce5;
+  --accent: #f2f4f8a2;
+  --accent-strong: #202e4f;
   --text-main: #ffffff;
   --text-muted: #ffffff;
   --border-subtle: rgba(97, 95, 95, 0);
